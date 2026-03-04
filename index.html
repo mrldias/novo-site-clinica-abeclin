@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ABECLIN | Especialidades Médicas de Elite em Guarulhos</title>
+    <meta name="description" content="Clínica multidisciplinar em Guarulhos com especialistas formados na Universidade de Tóquio. Endocrinologia, Oftalmologia e Cirurgia Plástica de alta precisão.">
+    
+    <!-- SEO & Social -->
+    <meta property="og:title" content="ABECLIN - Excelência Médica e Tecnologia">
+    <meta property="og:description" content="Saúde, Visão e Autoestima cuidadas por especialistas de renome internacional.">
+    <meta property="og:type" content="website">
+    
+    <!-- Fonts & Icons -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2, h3 { font-family: 'Poppins', sans-serif; }
+        
+        .glass-effect {
+            background: rgba(255, 255, 255, 0.9);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+        }
+
+        .gold-gradient {
+            background: linear-gradient(135deg, #B8860B 0%, #FFD700 100%);
+        }
+
+        .medical-blue {
+            background-color: #0F172A;
+        }
+
+        @media print { body { display: none !important; } }
+
+        /* Estilo Anti-Cópia */
+        .no-select {
+            -webkit-user-select: none;
+            -moz-user-select: none;
+            -ms-user-select: none;
+            user-select: none;
+        }
+
+        /* Animação de entrada */
+        .fade-in {
+            animation: fadeIn 0.8s ease-out forwards;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+
+    <!-- Schema.org - LocalBusiness -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "MedicalBusiness",
+      "name": "ABECLIN - Clínica Especializada",
+      "image": "https://abeclin.com.br/logo.png",
+      "@id": "",
+      "url": "https://abeclin.com.br",
+      "telephone": "+551124098299",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Rua Marret, 224, Vila Progresso",
+        "addressLocality": "Guarulhos",
+        "addressRegion": "SP",
+        "postalCode": "07095-140",
+        "addressCountry": "BR"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": -23.4612,
+        "longitude": -46.5244
+      },
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+        "opens": "08:00",
+        "closes": "18:00"
+      },
+      "sameAs": ["https://www.instagram.com/abeclin_clinicaespecializada"]
+    }
+    </script>
+</head>
+<body class="bg-slate-50 text-slate-900 no-select">
+
+    <!-- GTM Placeholder -->
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-XXXXXXX" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+
+    <!-- Sticky Header -->
+    <header class="fixed top-0 w-full z-50 glass-effect border-b border-slate-200 shadow-sm">
+        <nav class="container mx-auto px-4 h-20 flex items-center justify-between">
+            <div class="flex items-center gap-2">
+                <!-- Logo Refeito (Eliminando MEULOGO) -->
+                <div class="text-2xl font-bold text-slate-800 tracking-tighter flex items-center">
+                    <span class="text-blue-700">ABE</span>CLIN
+                    <div class="ml-2 h-6 w-[2px] bg-slate-300 hidden sm:block"></div>
+                    <span class="ml-2 text-[10px] leading-tight text-slate-500 uppercase tracking-widest hidden sm:block">Excelência em <br> Saúde Médica</span>
+                </div>
+            </div>
+
+            <!-- Desktop Nav -->
+            <div class="hidden md:flex items-center gap-8 text-sm font-semibold text-slate-600">
+                <a href="#especialidades" class="hover:text-blue-700 transition-colors">Especialidades</a>
+                <a href="#equipe" class="hover:text-blue-700 transition-colors">Corpo Clínico</a>
+                <a href="#convenios" class="hover:text-blue-700 transition-colors">Convênios</a>
+                <a href="https://wa.me/5511964792595?text=Olá, gostaria de agendar uma consulta." 
+                   data-action="click-cta-header"
+                   class="bg-blue-700 text-white px-6 py-2.5 rounded-full hover:bg-blue-800 transition-all shadow-md flex items-center gap-2">
+                    <i data-lucide="calendar" class="w-4 h-4"></i>
+                    Agendar Agora
+                </a>
+            </div>
+
+            <!-- Mobile Menu Toggle -->
+            <button class="md:hidden p-2 text-slate-700" id="mobileMenuBtn">
+                <i data-lucide="menu" class="w-6 h-6"></i>
+            </button>
+        </nav>
+    </header>
+
+    <main class="pt-20">
+        
+        <!-- Hero Section: Autoridade Imadiata -->
+        <section class="relative min-h-[85vh] flex items-center overflow-hidden bg-slate-900">
+            <div class="absolute inset-0 opacity-40">
+                <!-- Imagem Sugerida: Médicos Reais na Clínica -->
+                <img src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&q=80&w=2000" alt="Ambiente Abeclin" class="w-full h-full object-cover">
+            </div>
+            <div class="absolute inset-0 bg-gradient-to-r from-slate-950 via-slate-900/80 to-transparent"></div>
+
+            <div class="container mx-auto px-4 relative z-10 py-12">
+                <div class="max-w-3xl fade-in">
+                    <span class="inline-block px-4 py-1 rounded-full bg-blue-600/20 border border-blue-500/30 text-blue-400 text-xs font-bold uppercase tracking-widest mb-6">
+                        Tecnologia Médica de Vanguarda em Guarulhos
+                    </span>
+                    <h1 class="text-4xl md:text-6xl font-bold text-white leading-tight mb-6">
+                        Especialistas de Excelência para cuidar da sua <span class="text-blue-400">Saúde, Visão e Autoestima.</span>
+                    </h1>
+                    <p class="text-lg md:text-xl text-slate-300 mb-10 leading-relaxed">
+                        Corpo clínico com formação internacional na <strong>Universidade de Tóquio</strong> e décadas de experiência. Cuidado humanizado para pacientes particulares e convênios.
+                    </p>
+                    
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <a href="https://wa.me/5511964792595" 
+                           tool-name="agendar_consulta"
+                           tool-description="Agendamento rápido via WhatsApp"
+                           class="bg-green-600 hover:bg-green-700 text-white px-8 py-4 rounded-xl font-bold text-lg shadow-xl shadow-green-900/20 transition-all flex items-center justify-center gap-3 group">
+                            <i data-lucide="message-circle" class="w-6 h-6 group-hover:scale-110 transition-transform"></i>
+                            Falar com a Recepção (WhatsApp)
+                        </a>
+                        <a href="#especialidades" class="bg-white/10 hover:bg-white/20 text-white backdrop-blur-md border border-white/20 px-8 py-4 rounded-xl font-bold text-lg transition-all text-center">
+                            Conhecer Especialidades
+                        </a>
+                    </div>
+
+                    <!-- Trust Bar (Floating) -->
+                    <div class="mt-12 pt-8 border-t border-white/10 flex flex-wrap gap-6 items-center">
+                        <span class="text-slate-400 text-sm font-medium uppercase tracking-widest">Atendemos:</span>
+                        <div class="flex flex-wrap gap-4 opacity-70 hover:opacity-100 transition-opacity grayscale hover:grayscale-0">
+                            <!-- Logos de Convênios de Alta Conversão -->
+                            <span class="text-white font-bold italic text-lg">Amil</span>
+                            <span class="text-white font-bold italic text-lg">Sulamérica</span>
+                            <span class="text-white font-bold italic text-lg">Bradesco</span>
+                            <span class="text-white font-bold italic text-lg">Omint</span>
+                            <span class="text-white font-bold italic text-lg">Prevent Senior</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção: Corpo Clínico de Elite (Pilar de Autoridade) -->
+        <section id="equipe" class="py-24 bg-white">
+            <div class="container mx-auto px-4">
+                <div class="text-center max-w-2xl mx-auto mb-16">
+                    <h2 class="text-3xl md:text-4xl font-bold text-slate-900 mb-4 tracking-tight">Autoridade em Cada Especialidade</h2>
+                    <p class="text-slate-600">Nossa equipe é formada por mestres e doutores com sólida formação nas melhores instituições do Brasil e do mundo.</p>
+                </div>
+
+                <div class="grid md:grid-cols-3 gap-8">
+                    <!-- Dra Edna (Endo) -->
+                    <div class="bg-slate-50 p-8 rounded-3xl border border-slate-100 hover:shadow-2xl transition-all group">
+                        <div class="w-24 h-24 bg-blue-100 rounded-full mb-6 flex items-center justify-center">
+                            <i data-lucide="stethoscope" class="w-10 h-10 text-blue-700"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-1">Dra. Edna Shizuka Abe Nakano</h3>
+                        <p class="text-blue-700 font-semibold mb-4">Endocrinologia | CRM 16752</p>
+                        <p class="text-slate-600 text-sm mb-6 leading-relaxed">
+                            Mais de 4 décadas de experiência clínica. Referência em tratamento de diabetes e controle metabólico em Guarulhos.
+                        </p>
+                        <ul class="text-xs space-y-2 text-slate-500 mb-6">
+                            <li class="flex items-center gap-2"><i data-lucide="check-circle" class="w-3 h-3 text-green-500"></i> Gestão de Doenças Crônicas</li>
+                            <li class="flex items-center gap-2"><i data-lucide="check-circle" class="w-3 h-3 text-green-500"></i> Acompanhamento Personalizado</li>
+                        </ul>
+                    </div>
+
+                    <!-- Dr Claudio (Oftalmo) -->
+                    <div class="bg-slate-50 p-8 rounded-3xl border border-slate-100 hover:shadow-2xl transition-all group scale-105 shadow-xl ring-2 ring-blue-600/5 z-10">
+                        <div class="w-24 h-24 bg-blue-100 rounded-full mb-6 flex items-center justify-center">
+                            <i data-lucide="eye" class="w-10 h-10 text-blue-700"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-1">Dr. Claudio Gilberto Yuji Nakano</h3>
+                        <p class="text-blue-700 font-semibold mb-4">Oftalmologia | CRM 131300</p>
+                        <p class="text-slate-600 text-sm mb-6 leading-relaxed">
+                            Especialista em cirurgia de catarata refrativa e saúde ocular avançada. Tecnologia de precisão para sua visão.
+                        </p>
+                        <ul class="text-xs space-y-2 text-slate-500 mb-6">
+                            <li class="flex items-center gap-2"><i data-lucide="check-circle" class="w-3 h-3 text-green-500"></i> Cirurgia de Catarata a Laser</li>
+                            <li class="flex items-center gap-2"><i data-lucide="check-circle" class="w-3 h-3 text-green-500"></i> Exames de Alta Complexidade</li>
+                        </ul>
+                    </div>
+
+                    <!-- Dra Cristina (Plástica/Japão) -->
+                    <div class="bg-slate-50 p-8 rounded-3xl border border-slate-100 hover:shadow-2xl transition-all group">
+                        <div class="w-24 h-24 bg-blue-100 rounded-full mb-6 flex items-center justify-center overflow-hidden">
+                            <i data-lucide="sparkles" class="w-10 h-10 text-blue-700"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-1">Dra. Cristina Sayuri Nakano</h3>
+                        <p class="text-blue-700 font-semibold mb-4">Cirurgia Plástica | CRM 115912</p>
+                        <div class="inline-block bg-amber-100 text-amber-800 text-[10px] font-bold px-2 py-0.5 rounded mb-4 uppercase">
+                            Formação: Univ. de Tóquio, Japão
+                        </div>
+                        <p class="text-slate-600 text-sm mb-6 leading-relaxed">
+                            Especialista pelo Hospital Defeitos da Face e Pós-graduada na <strong>Universidade de Tóquio</strong> em Implante Capilar.
+                        </p>
+                        <ul class="text-xs space-y-2 text-slate-500 mb-6">
+                            <li class="flex items-center gap-2"><i data-lucide="check-circle" class="w-3 h-3 text-green-500"></i> Implante Capilar de Precisão</li>
+                            <li class="flex items-center gap-2"><i data-lucide="check-circle" class="w-3 h-3 text-green-500"></i> Cirurgia Plástica Estética e Reparadora</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção: Ethos & Prova Social -->
+        <section class="py-20 bg-slate-900 text-white overflow-hidden relative">
+            <div class="absolute right-0 bottom-0 opacity-10">
+                <i data-lucide="heart" class="w-96 h-96"></i>
+            </div>
+            <div class="container mx-auto px-4 text-center">
+                <blockquote class="max-w-4xl mx-auto">
+                    <p class="text-3xl md:text-5xl font-light italic leading-tight mb-12">
+                        "Ao cuidar de uma doença você pode ganhar ou perder. <br class="hidden md:block"> 
+                        <span class="text-blue-400 font-semibold">Ao cuidar de uma pessoa você sempre vence.</span>"
+                    </p>
+                    <cite class="text-slate-400 uppercase tracking-[0.3em] text-sm font-bold">— Princípio ABECLIN</cite>
+                </blockquote>
+                
+                <div class="mt-20 grid grid-cols-2 md:grid-cols-4 gap-8">
+                    <div>
+                        <p class="text-4xl font-bold text-blue-400 mb-2">+40</p>
+                        <p class="text-slate-400 text-xs uppercase font-bold tracking-widest">Anos de História</p>
+                    </div>
+                    <div>
+                        <p class="text-4xl font-bold text-blue-400 mb-2">10k</p>
+                        <p class="text-slate-400 text-xs uppercase font-bold tracking-widest">Vidas Transformadas</p>
+                    </div>
+                    <div>
+                        <p class="text-4xl font-bold text-blue-400 mb-2">100%</p>
+                        <p class="text-slate-400 text-xs uppercase font-bold tracking-widest">Rigor Ético</p>
+                    </div>
+                    <div>
+                        <p class="text-4xl font-bold text-blue-400 mb-2">Tokyo</p>
+                        <p class="text-slate-400 text-xs uppercase font-bold tracking-widest">Nível de Precisão</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Especialidades & Convênios -->
+        <section id="especialidades" class="py-24 bg-slate-50">
+            <div class="container mx-auto px-4">
+                <div class="flex flex-col md:flex-row gap-16">
+                    <div class="md:w-1/3">
+                        <h2 class="text-4xl font-bold text-slate-900 mb-8 leading-tight">Soluções Médicas Completas</h2>
+                        <p class="text-slate-600 mb-8 leading-relaxed">
+                            Unimos a tradição do cuidado humanizado à tecnologia de diagnóstico avançado para oferecer o melhor tratamento em Guarulhos.
+                        </p>
+                        
+                        <div class="space-y-4">
+                            <div class="flex items-center gap-4 p-4 bg-white rounded-2xl shadow-sm border border-slate-100">
+                                <div class="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center">
+                                    <i data-lucide="map-pin" class="text-blue-700 w-5 h-5"></i>
+                                </div>
+                                <span class="font-semibold text-slate-700">Fácil acesso em Guarulhos</span>
+                            </div>
+                            <div class="flex items-center gap-4 p-4 bg-white rounded-2xl shadow-sm border border-slate-100">
+                                <div class="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center">
+                                    <i data-lucide="shield-check" class="text-blue-700 w-5 h-5"></i>
+                                </div>
+                                <span class="font-semibold text-slate-700">Protocolos LGPD Ativos</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="md:w-2/3 grid sm:grid-cols-2 gap-4">
+                        <div class="p-6 bg-white rounded-2xl border border-slate-200 hover:border-blue-500 transition-all cursor-default">
+                            <h4 class="font-bold text-xl mb-2 flex items-center gap-2">
+                                <span class="w-2 h-2 bg-blue-600 rounded-full"></span> Endocrinologia
+                            </h4>
+                            <p class="text-slate-500 text-sm">Tratamento de diabetes, tireoide, obesidade e distúrbios hormonais com foco em longevidade.</p>
+                        </div>
+                        <div class="p-6 bg-white rounded-2xl border border-slate-200 hover:border-blue-500 transition-all cursor-default">
+                            <h4 class="font-bold text-xl mb-2 flex items-center gap-2">
+                                <span class="w-2 h-2 bg-blue-600 rounded-full"></span> Oftalmologia
+                            </h4>
+                            <p class="text-slate-500 text-sm">Cirurgia de Catarata Refrativa, tratamento de glaucoma e exames preventivos de retina.</p>
+                        </div>
+                        <div class="p-6 bg-white rounded-2xl border border-slate-200 hover:border-blue-500 transition-all cursor-default">
+                            <h4 class="font-bold text-xl mb-2 flex items-center gap-2">
+                                <span class="w-2 h-2 bg-blue-600 rounded-full"></span> Cirurgia Plástica
+                            </h4>
+                            <p class="text-slate-500 text-sm">Procedimentos faciais e corporais focados em resultados naturais e segurança hospitalar.</p>
+                        </div>
+                        <div class="p-6 bg-white rounded-2xl border border-slate-200 hover:border-blue-500 transition-all cursor-default">
+                            <h4 class="font-bold text-xl mb-2 flex items-center gap-2">
+                                <span class="w-2 h-2 bg-blue-600 rounded-full"></span> Implante Capilar
+                            </h4>
+                            <p class="text-slate-500 text-sm">Técnicas avançadas de alta densidade com formação na Universidade de Tokyo, Japão.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer: Centralização de Check-out & LGPD -->
+    <footer class="medical-blue py-20 text-white border-t border-white/5">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-3 gap-16">
+                <!-- Col 1: Bio -->
+                <div>
+                    <div class="text-2xl font-bold mb-6 tracking-tighter">
+                        <span class="text-blue-400">ABE</span>CLIN
+                    </div>
+                    <p class="text-slate-400 text-sm leading-relaxed mb-8">
+                        Excelência médica multidisciplinar focada em restaurar a qualidade de vida através da ciência e do acolhimento humano.
+                    </p>
+                    <div class="flex gap-4">
+                        <a href="https://www.instagram.com/abeclin_clinicaespecializada" class="w-10 h-10 bg-white/5 rounded-full flex items-center justify-center hover:bg-blue-600 transition-colors">
+                            <i data-lucide="instagram" class="w-5 h-5"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Col 2: Contato Unificado (Aniquilando Paradox of Choice) -->
+                <div>
+                    <h4 class="text-lg font-bold mb-6">Central de Atendimento</h4>
+                    <div class="space-y-4">
+                        <a href="https://wa.me/5511964792595" class="flex items-center gap-4 group">
+                            <div class="w-10 h-10 bg-green-600/20 rounded-lg flex items-center justify-center">
+                                <i data-lucide="message-square" class="w-5 h-5 text-green-500"></i>
+                            </div>
+                            <div>
+                                <p class="text-xs text-slate-500 font-bold uppercase tracking-widest">WhatsApp Principal</p>
+                                <p class="text-lg font-semibold group-hover:text-green-500 transition-colors">(11) 96479-2595</p>
+                            </div>
+                        </a>
+                        <div class="flex items-center gap-4">
+                            <div class="w-10 h-10 bg-blue-600/20 rounded-lg flex items-center justify-center">
+                                <i data-lucide="phone" class="w-5 h-5 text-blue-500"></i>
+                            </div>
+                            <div>
+                                <p class="text-xs text-slate-500 font-bold uppercase tracking-widest">Telefone Fixo</p>
+                                <p class="text-lg font-semibold">(11) 2409-8299</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Col 3: Localização -->
+                <div>
+                    <h4 class="text-lg font-bold mb-6">Endereço</h4>
+                    <p class="text-slate-400 mb-6 leading-relaxed">
+                        Rua Marret, 224 - Vila Progresso <br>
+                        Guarulhos, SP - CEP 07095-140
+                    </p>
+                    <a href="https://maps.google.com/?q=Rua+Marret+224+Guarulhos" target="_blank" class="text-blue-400 hover:text-blue-300 font-bold flex items-center gap-2">
+                        <i data-lucide="map" class="w-4 h-4"></i> Ver no Google Maps
+                    </a>
+                </div>
+            </div>
+
+            <!-- LGPD & Copyright -->
+            <div class="mt-20 pt-10 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-6 text-[10px] text-slate-500 uppercase tracking-widest">
+                <div class="text-center md:text-left">
+                    © 2024 ABECLIN Clínica de Especialidades Médicas. Todos os direitos reservados.
+                </div>
+                <div class="flex gap-6">
+                    <a href="#" class="hover:text-white transition-colors">Termos de Uso</a>
+                    <a href="#" class="hover:text-white transition-colors underline decoration-blue-500/50 underline-offset-4">Política de Privacidade (LGPD)</a>
+                </div>
+                <div>
+                    Responsável Técnico: Dra. Edna Nakano | CRM 16752
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Action Button -->
+    <a href="https://wa.me/5511964792595?text=Olá, vim pelo site e gostaria de informações sobre consulta." 
+       class="fixed bottom-6 right-6 z-[999] bg-green-600 text-white p-4 rounded-full shadow-2xl hover:scale-110 active:scale-95 transition-all flex items-center justify-center"
+       aria-label="Agendar via WhatsApp">
+        <i data-lucide="message-circle" class="w-8 h-8"></i>
+        <span class="absolute right-full mr-4 bg-white text-slate-900 px-4 py-2 rounded-xl font-bold shadow-lg text-sm whitespace-nowrap opacity-0 md:group-hover:opacity-100 transition-opacity pointer-events-none">
+            Fale conosco agora!
+        </span>
+    </a>
+
+    <!-- Scripts -->
+    <script>
+        // Inicialização de Ícones
+        lucide.createIcons();
+
+        // Mobile Menu Logic
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        mobileMenuBtn.onclick = () => {
+            // Placeholder: Em uma SPA, aqui abriria o menu. 
+            // Para conversão, focamos na ação de ligar ou descer a âncora.
+            window.scrollTo({ top: document.body.scrollHeight, behavior: 'smooth' });
+        };
+
+        // Anti-Cópia & Proteção de Credenciais
+        if (window.self === window.top) {
+            document.addEventListener('contextmenu', e => e.preventDefault());
+            document.addEventListener('keydown', e => {
+                if (e.ctrlKey && (e.key === 'u' || e.key === 's' || e.key === 'i')) e.preventDefault();
+            });
+        }
+
+        // Captura de UTM para Copia Dinâmica
+        const urlParams = new URLSearchParams(window.location.search);
+        const campaign = urlParams.get('utm_campaign');
+        if (campaign) {
+            document.querySelectorAll('.dynamic-copy').forEach(el => {
+                if (campaign.toLowerCase().includes('plastica')) {
+                    el.textContent = "Transforme sua autoestima com segurança absoluta.";
+                }
+            });
+        }
+
+        // Tracking Simplificado
+        document.querySelectorAll('[data-action]').forEach(btn => {
+            btn.addEventListener('click', () => {
+                console.log(`Event tracked: ${btn.getAttribute('data-action')}`);
+                // Aqui seria o window.dataLayer.push se o GTM estivesse configurado
+            });
+        });
+    </script>
+</body>
+</html>
